@@ -9,6 +9,16 @@ framework that decomposes complex mathematical problems into smaller subgoals
 (using an AND-OR DAG blueprint) and iteratively refines formal proofs using Lean
 compiler feedback and LLM-based reviews.
 
+## Try LEAP
+
+*   **[LEAP CLI](https://github.com/billkunghappy/LEAP-CLI)**: Runs LEAP inside
+    the coding-agent CLI you already use (Claude Code, Codex, or Antigravity).
+    A team of agents proves your Lean 4 theorems and returns a `sorry`-free
+    proof that compiles in the Lean kernel.
+*   **[LEAP website](https://billkunghappy.github.io/LEAP)**: Project overview
+    and results. The website will be kept up to date with the latest LEAP
+    results.
+
 ## Latest Results
 
 Since the paper, LEAP has been extended into a more general multi-agent

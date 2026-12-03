@@ -34,6 +34,10 @@ problems.
 
 ## [FutureMath](FutureMath/README.md)
 
+## [Cohen–Lenstra Heuristics](cohen_lenstra/README.md)
+Results on the average 5-torsion and the second moment of 3-torsion in class
+groups of quadratic fields, obtained in collaboration with the Cogentic team.
+
 ## License and disclaimer
 
 Copyright 2025 Google LLC

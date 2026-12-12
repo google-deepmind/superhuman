@@ -32,16 +32,13 @@ and Google DeepMind; Yang Cai is also affiliated with Yale University).
 The Lean 4 formalizations of the main theorems of both papers (verified with no
 custom axioms beyond Lean 4's standard kernel axioms `propext`,
 `Classical.choice`, and `Quot.sound`) were obtained entirely by the Cogentic
-harness. To keep the repository lightweight, both standalone Mathlib-only Lake
-packages are distributed as release tarballs under the
-[`cohen-lenstra-lean-v1`](https://github.com/google-deepmind/superhuman/releases/tag/cohen-lenstra-lean-v1)
-GitHub Release:
+harness. Both standalone Mathlib-only Lake packages are distributed as tarballs
+in this directory:
 
 *   **Average 5-torsion** (Lean `v4.33.1`, Mathlib commit
     `0df444a360eaa60ab8c11dca51a86af692955474`, 4,534 `.lean` files,
     ~3.87M LoC):
-    [`cohen_lenstra_5_torsion.tar.gz`](https://github.com/google-deepmind/superhuman/releases/download/cohen-lenstra-lean-v1/cohen_lenstra_5_torsion.tar.gz)
-    (SHA-256:
+    [`cohen_lenstra_5_torsion.tar.gz`](cohen_lenstra_5_torsion.tar.gz) (SHA-256:
     `196f7f85a9b1f14df5cba214877a454edf187d3d9100b1d0b3f3517f47ecc99f`). Proves
     Theorem 1.1 and eq. (1.1) unconditionally
     (`Cl5ExactAsymptotic.thm_main_asymptotic`; note that
@@ -51,7 +48,7 @@ GitHub Release:
 *   **Second moment of 3-torsion** (Lean `v4.33.0`, Mathlib commit
     `0df444a360eaa60ab8c11dca51a86af692955474`, 279 `.lean` files,
     ~151k LoC):
-    [`cohen_lenstra_3_torsion_second_moment.tar.gz`](https://github.com/google-deepmind/superhuman/releases/download/cohen-lenstra-lean-v1/cohen_lenstra_3_torsion_second_moment.tar.gz)
+    [`cohen_lenstra_3_torsion_second_moment.tar.gz`](cohen_lenstra_3_torsion_second_moment.tar.gz)
     (SHA-256:
     `84e672e2158123f4f4e2695c616b0620e03ce07b8e44a54619a42357a5aaf315`). Proves
     the unconditional linear upper bound on the second moment of 3-torsion in
@@ -59,8 +56,7 @@ GitHub Release:
     (`Cl3SecondMoment.cl3_second_moment_upper`, verified with
     `lake comparator`; covers imaginary quadratic fields only — the real
     quadratic case from the companion PDF is outside the Lean scope).
-*   **Checksums:**
-    [`SHA256SUMS`](https://github.com/google-deepmind/superhuman/releases/download/cohen-lenstra-lean-v1/SHA256SUMS).
+*   **Checksums:** [`SHA256SUMS`](SHA256SUMS).
 
 ### Verification
 
